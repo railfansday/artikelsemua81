@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecosystem: How iFood scales coding agents across 15,000 repositories</title>
+    <meta name="description" content="as many vulnerabilities fixed through the security platform. The Remote Agents Platform turned engineering tasks into API calls: teams delegate the work, e">
+    <meta name="keywords" content="ecosystem, ifood, scales, coding, agents, across">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua81/artikel/ecosystem-how-ifood-scales-coding-agents-across-15000-repositorie-669.html">
+    <meta property="og:title" content="Ecosystem: How iFood scales coding agents across 15,000 repositories">
+    <meta property="og:description" content="as many vulnerabilities fixed through the security platform. The Remote Agents Platform turned engineering tasks into API calls: teams delegate the work, e">
+    <meta property="og:image" content="https://images.ctfassets.net/kftzwdyauwt9/4Ts7RsLLSU4iEOxQwBkGgg/cbf56c075004a9ae2c41af4d5f7b428b/ifood-customer-story-social.png?w=1600&h=900&fit=fill">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua81/artikel/ecosystem-how-ifood-scales-coding-agents-across-15000-repositorie-669.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Ecosystem: How iFood scales coding agents across 15,000 repositories", "image": ["https://images.ctfassets.net/kftzwdyauwt9/4Ts7RsLLSU4iEOxQwBkGgg/cbf56c075004a9ae2c41af4d5f7b428b/ifood-customer-story-social.png?w=1600&h=900&fit=fill"], "datePublished": "2026-11-24T00:00:00", "dateModified": "2026-12-02T08:09:30.195577", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua81/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua81/artikel/ecosystem-how-ifood-scales-coding-agents-across-15000-repositorie-669.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://railfansday.github.io/artikelsemua81/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://railfansday.github.io/artikelsemua81/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Ecosystem: How iFood scales coding agents across 15,000 repositories", "item": "https://railfansday.github.io/artikelsemua81/artikel/ecosystem-how-ifood-scales-coding-agents-across-15000-repositorie-669.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Ecosystem: How iFood scales coding agents across 15,000 repositories?", "acceptedAnswer": {"@type": "Answer", "text": "The Remote Agents Platform turned engineering tasks into API calls: teams delegate the work, execution takes place in a remote sandbox, and the result comes back as a merge request. In the internal security platform, the number of vulnerabilities fixed more than doubled."}}, {"@type": "Question", "name": "What are the key details about Ecosystem: How iFood scales coding agents across 15,000 repositories?", "acceptedAnswer": {"@type": "Answer", "text": "iFood maintains more than 15,000 code repositories. Each periodically needs specific tasks performed: validating code to ensure it meets internal standards, fixing vulnerable dependencies, or running an analysis."}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-11-24T00:00:00">
+    <meta property="article:modified_time" content="2026-12-02T08:09:30.195577">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Ecosystem: How iFood scales coding agents across 15,000 repositories">
+    <meta name="twitter:description" content="as many vulnerabilities fixed through the security platform. The Remote Agents Platform turned engineering tasks into API calls: teams delegate the work, e">
+    <meta name="twitter:image" content="https://images.ctfassets.net/kftzwdyauwt9/4Ts7RsLLSU4iEOxQwBkGgg/cbf56c075004a9ae2c41af4d5f7b428b/ifood-customer-story-social.png?w=1600&h=900&fit=fill">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Ecosystem: How iFood scales coding agents across 15,000 repositories</h1>
+        <div class="meta-line">🌐 Source: <strong>Openai</strong> &bull; 📅 24 Nov 2026 &bull; ⏱️ 6 min read (1209 words, 📚 Deep Dive, 🟢 Easy)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Ecosystem: How iFood scales coding agents across 15,000 repositories%20https://railfansday.github.io/artikelsemua81/artikel/ecosystem-how-ifood-scales-coding-agents-across-15000-repositorie-669.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Ecosystem: How iFood scales coding agents across 15,000 repositories&url=https://railfansday.github.io/artikelsemua81/artikel/ecosystem-how-ifood-scales-coding-agents-across-15000-repositorie-669.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>as many vulnerabilities fixed through the security platform.</li><li style='margin-bottom:6px;'>The Remote Agents Platform turned engineering tasks into API calls: teams delegate the work, execution takes place in a remote sandbox, and the result comes back as a merge request.</li><li style='margin-bottom:6px;'>iFood maintains more than 15,000 code repositories.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-669"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-669"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-669"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Ecosystem: How iFood scales coding agents across 15,000 repositories" loading="lazy" src="https://images.ctfassets.net/kftzwdyauwt9/4Ts7RsLLSU4iEOxQwBkGgg/cbf56c075004a9ae2c41af4d5f7b428b/ifood-customer-story-social.png?w=1600&amp;h=900&amp;fit=fill" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-669">as many vulnerabilities fixed through the security platform.</p>
+<p>The Remote Agents Platform turned engineering tasks into API calls: teams delegate the work, execution takes place in a remote sandbox, and the result comes back as a merge request. In the internal security platform, the number of vulnerabilities fixed more than doubled.</p>
+<p>iFood maintains more than 15,000 code repositories. Each periodically needs specific tasks performed: validating code to ensure it meets internal standards, fixing vulnerable dependencies, or running an analysis.</p>
+<p>According to recent reports, none of these tasks is difficult on its own. The challenge comes when those tasks multiply.</p>
+<p>“Solving this for one repository is easy. The challenge is solving it at scale,” states Victor Coelho, Senior Software Engineer at iFood. “The Remote Agents Platform is designed to make it possible to solve this at scale across all 15,000 repositories.”.</p>
+<p>Before the platform, each team tackled the problem in its own way—and they all ran into the same obstacle.</p>
+<p>It has been revealed that “Before, we had fragmented solutions. Imagine several teams at iFood trying to solve different problems, but without this layer, this agentic runtime, available to them. In the end, those solutions always ran into the same problem.”.</p>
+<p>What was missing wasn’t intelligence or a use case. It was execution infrastructure. A dedicated runtime.</p>
+<p>The team describes the Remote Agents Platform as an API that launches a remote agentic coding task. The cycle has three steps: the user submits a prompt and environment requirements through a REST call; the platform processes the task on a dedicated remote runner inside an isolated sandbox; and the result is retrieved later.</p>
+<p>Sources indicate that “The platform’s entry point, its interface, is a simple REST API. Users can use this API to create the runs they need. Internally, we handle and manage the entire lifecycle and delegate execution to isolated sandboxes,” he explains. Task progress can be monitored in real time.</p>
+<p>The runner’s internal design alternates between two different types of steps—and that combination makes the overall workflow predictable.</p>
+<p>Recent findings suggest that deterministic steps bookend the workflow: cloning the repository, importing the skills the agent can use, and setting up the working branch at the start; publishing the merge request and making the generated artifacts available at the end. In between is the agentic execution itself, running GPT‑5.6 Luna inside the sandbox.</p>
+<p>“It’s a combination of those two things: deterministic steps and agentic execution within the workflow.”.</p>
+<p>The sandbox runs Ubuntu and includes the toolchains iFood’s ecosystem requires—Python, Java, Kotlin, C#, TypeScript, Rust, JavaScript, and Go—along with general-purpose tools. Beyond the sandbox, the agent can access Nexus, GitLab, Docker, Snyk, Kubernetes, and AWS.</p>
+<p>The model choice came down to three factors considered together, rather than just one.</p>
+<p>“We chose GPT‑5.6 Luna because, among models at the same checkpoint, the benchmarks showed it offered a great balance of intelligence, efficiency, and execution speed—how quickly it could complete tasks. Those three qualities together led us to choose GPT‑5.6 Luna.”.</p>
+<p>That balance matters more for a platform built to scale than it would for a one-off use case. With tens of thousands of tokens being consumed, the average cost of four U.S. cents per run stops being a minor detail and becomes an architectural consideration.</p>
+<p>Delegating execution at scale creates a latest challenge: automatically determining whether the agent did what it was supposed to do.</p>
+<p>iFood’s answer comes in the step after the session. Once execution is complete, the result is processed using OpenAI’s Structured Outputs, which requires the output to conform to a predefined contract.</p>
+<p>The platform already powers an internal iFood security product that scans the 15,000 repositories for vulnerable dependencies and attempts to fix them.</p>
+<p>The migration had a direct impact: “With our platform, the accuracy of those changes, those fixes, more than doubled,” claims Coelho.</p>
+<p>Industry observers note that this use case illustrates the idea behind the platform: the security team didn’t need to build its own agentic runtime or become experts in agent orchestration. It needed to call an API.</p>
+<p>The team emphasizes what asynchronous execution frees developers to do, rather than replacement.</p>
+<p id="sec-mid-669">Because the task is delegated and runs without supervision, the developer doesn’t have to stay focused on monitoring it.</p>
+<p>“While they’re in a meeting, they can launch a code fix, a performance analysis, or another task that’s a little more routine—something they can delegate without having to monitor it at that moment.”.</p>
+<p>It has been revealed that routine work no longer competes for the team’s attention. That leaves time for problems that require judgment.</p>
+<p>The Remote Agents Platform was designed as an internal layer with similarities to the way OpenAI makes this type of task available to external customers.</p>
+<p>“The Remote Agents Platform drew a lot of inspiration from OpenAI’s APIs, both the Batch API and the Agents API, which is an even more recent OpenAI product. We built a platform that resembles those products, but is internal to iFood.”.</p>
+<p>According to recent reports, the inspiration went beyond the concept. It extends to the design of the interfaces, the organization of resources, and the approach to asynchronous execution with results retrieved later.</p>
+<p>The platform has completed more than 25,000 tasks, consuming more than 27 billion tokens, at an average cost of US$0.04 per run.</p>
+<p>After migrating to the Remote Agents Platform, the internal security platform more than doubled both the accuracy of its fixes and the number of vulnerabilities resolved.</p>
+<p>Coverage extends across iFood’s more than 15,000 code repositories.</p>
+<p>All runs use GPT‑5.6 Luna, chosen for its balance of intelligence, efficiency, and speed.</p>
+<p>Structured Outputs ensures that each session returns a result that follows a predefined contract, whether positive or negative.</p>
+<p>Product teams have moved from building fragmented solutions to delegating agentic execution through a REST API.</p>
+<p>The bottleneck is often the runtime, not the use case. Several teams already knew what they wanted to automate; they lacked an environment in which to run it.</p>
+<p>Combine deterministic steps with agentic execution. Cloning, publishing, and making artifacts available don’t require a model; the complex task in between does.</p>
+<p>Industry observers note that treat cost per run as an architectural decision. At scale, the cost per task determines what is feasible to automate.</p>
+<p>According to recent reports, require outputs to follow a contract. Without a structured response, there’s no way to know at scale whether the agent achieved its objective.</p>
+<p>Asynchronous execution is the real productivity gain. The value lies in not having to monitor the work, rather than completing it faster while watching over it.</p>
+<p>Expose agentic capabilities through an internal API so other teams can use them without rebuilding the infrastructure.</p>
+<p>Isolate each run in its own sandbox, with your ecosystem’s toolchains already installed.</p>
+<p>Choose a model by considering intelligence, cost, and speed together, rather than a single benchmark.</p>
+<p>Use structured outputs to classify success and failure automatically.</p>
+<p>Start with an internal user with a clear pain point and high volume—at iFood, that was the security platform.</p>
+<p>The team looks to bring the platform to many more use cases across iFood, expanding the range of internal products that delegate agentic execution to it—with cost per task determining whether that expansion can be sustained.</p>
+<p id="sec-end-669">Product updates, practical guides, upcoming events, and more.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="ecosystem-govern-ai-agents-on-gke-a-deep-dive-into-gemini-platfor-603.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Ecosystem: Govern AI agents on GKE: a deep dive into Gemini platform agent governance</a></li><li><a href="ecosystem-breaking-cisco-and-openai-dispatch-ai-agents-to-shield--577.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Ecosystem: Breaking: Cisco and OpenAI dispatch AI agents to shield vulnerable systems before permanent patches arrive</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://openai.com/business/customer-stories/ifood" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="sustainability-newly-introduced-technology-strategy-opens-new-opp-670.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #670. Sustainability: Newly introduced Technology Strategy Op</a></div>
+        <div><a href="ecosystem-put-gemini-to-work-for-you-668.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #668. Ecosystem: Put Gemini to work for you &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="ecosystem-govern-ai-agents-on-gke-a-deep-dive-into-gemini-platfor-603.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #603. Ecosystem: Govern AI agents on GKE: a deep dive into Gemini platform agent governance
+        </a>
+        
+        <a href="ecosystem-breaking-cisco-and-openai-dispatch-ai-agents-to-shield--577.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #577. Ecosystem: Breaking: Cisco and OpenAI dispatch AI agents to shield vulnerable systems before permanent patches arrive
+        </a>
+        
+        <a href="ecosystem-kernel-raises-60-million-to-help-ai-agents-make-payment-549.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #549. Ecosystem: Kernel Raises $60 Million to Help AI Agents Make Payments
+        </a>
+        
+        <a href="ecosystem-latest-update-docker-sandboxes-vs-containers-choosing-t-497.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #497. Ecosystem: Latest Update: Docker Sandboxes vs. Containers: Choosing the Right Isolation for AI Agents
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="ecosystem-tech-report-bringing-your-pensions-together-757.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #757. Ecosystem: Tech Report: Bringing your pensions together</a></li><li style="margin-bottom:5px;"><a href="net-zero-burnham-rules-out-calling-early-election-756.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #756. Net Zero: Burnham rules out calling early election</a></li><li style="margin-bottom:5px;"><a href="sustainability-best-real-estate-investing-conferences-in-2024-chr-755.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #755. Sustainability: Best Real Estate Investing Conferences in 2024 (Chronological Order)</a></li><li style="margin-bottom:5px;"><a href="watershed-your-introductory-guide-to-student-finance-in-2025-26-754.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #754. Watershed: Your introductory guide to student finance in 2025-26</a></li><li style="margin-bottom:5px;"><a href="renewable-energy-tech-report-britain-faces-unprecedented-squeeze--753.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #753. Renewable Energy: Tech Report: Britain faces unprecedented squeeze on incomes, IFS states</a></li><li style="margin-bottom:5px;"><a href="emissions-4-common-esg-investment-myths-and-the-truth-behind-them-752.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #752. Emissions: 4 common ESG investment myths and the truth behind them</a></li><li style="margin-bottom:5px;"><a href="clean-energy-oil-prices-plunge-after-republicans-suffer-midterms--751.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #751. Clean Energy: Oil prices plunge after Republicans suffer midterms defeat</a></li><li style="margin-bottom:5px;"><a href="woodland-christmas-gifts-for-kids-2026-brilliant-ideas-theyll-act-750.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #750. Woodland: Christmas Gifts for Kids 2026: Brilliant Ideas They’ll Actually Use (And a Few Surprises)</a></li><li style="margin-bottom:5px;"><a href="emissions-breaking-premiers-proposal-to-scrap-ndps-cleanbc-progra-749.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #749. Emissions: Breaking: Premier&#x27;s proposal to scrap NDP&#x27;s CleanBC program will &#x27;reset&#x27; climate policies</a></li><li style="margin-bottom:5px;"><a href="net-zero-are-heat-pumps-worth-it-uk-costs-grants-pros-and-cons-748.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #748. Net Zero: Are heat pumps worth it? UK costs, grants, pros and cons</a></li><li style="margin-bottom:5px;"><a href="net-zero-ai-fuels-fastest-economic-growth-in-two-years-747.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #747. Net Zero: AI fuels fastest economic growth in two years</a></li><li style="margin-bottom:5px;"><a href="wildlife-ontario-tourist-who-abducted-las-vegas-flamingo-avoids-j-746.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #746. Wildlife: Ontario tourist who abducted Las Vegas flamingo avoids jail. ‘He didn’t want to hurt Peachy’</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
