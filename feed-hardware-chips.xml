@@ -4,8 +4,20 @@
     <title>Portal Berita - Hardware & Chips</title>
     <link>https://railfansday.github.io/artikelsemua81/</link>
     <description>Curated news feed for Hardware & Chips.</description>
-    <lastBuildDate>Fri, 04 Dec 2026 09:48:07 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 20:54:01 -0000</lastBuildDate>
     
+            <item>
+                <title>Ecosystem: Latest Update: Nvidia shares tumble on a report they will delay 10-Q filing</title>
+                <link>https://railfansday.github.io/artikelsemua81/artikel/ecosystem-latest-update-nvidia-shares-tumble-on-a-report-they-wil-1789.html</link>
+                <guid>https://railfansday.github.io/artikelsemua81/artikel/ecosystem-latest-update-nvidia-shares-tumble-on-a-report-they-wil-1789.html</guid>
+                <description>Nvidia shares are down 7% in pre-market trading after Semafor's Rohan Goswami reported, citing sources, that the company is expected to delay its 10-Q filing. The reason for the delay isn't known. The stock closed at $150.57 yesterday, which puts it around $140 in early trading. ...</description>
+            </item>
+            <item>
+                <title>Ecosystem: US senators grill Jensen Huang on chip smuggling during brutal hearing</title>
+                <link>https://railfansday.github.io/artikelsemua81/artikel/ecosystem-us-senators-grill-jensen-huang-on-chip-smuggling-during-1742.html</link>
+                <guid>https://railfansday.github.io/artikelsemua81/artikel/ecosystem-us-senators-grill-jensen-huang-on-chip-smuggling-during-1742.html</guid>
+                <description>Nvidia founder and CEO Jensen Huang faced the U.S. Senate yesterday and was brutally rebuked by lawmakers during the live hearing. The entire public testimony has been streamed via C-SPAN on YouTube, lasting a little over three hours, with multiple senators asking Mr. Huang about...</description>
+            </item>
             <item>
                 <title>Planet: Everything revealed at the PC Gaming Show: Most Wanted 2026</title>
                 <link>https://railfansday.github.io/artikelsemua81/artikel/planet-everything-revealed-at-the-pc-gaming-show-most-wanted-2026-1313.html</link>
@@ -83,18 +95,6 @@
                 <link>https://railfansday.github.io/artikelsemua81/artikel/planet-nvidias-board-built-itself-a-lifeboat-heres-why-australian-560.html</link>
                 <guid>https://railfansday.github.io/artikelsemua81/artikel/planet-nvidias-board-built-itself-a-lifeboat-heres-why-australian-560.html</guid>
                 <description>If you like this article, share it with your friends. For most of that time, I’ve built the governance structures that some of our biggest and most influential companies use to pursue equity and fairness in their cultures, processes and products. These days, I work mostly in AI e...</description>
-            </item>
-            <item>
-                <title>Ecosystem: How Nvidia became a money-making machine worth trillions</title>
-                <link>https://railfansday.github.io/artikelsemua81/artikel/ecosystem-how-nvidia-became-a-money-making-machine-worth-trillion-559.html</link>
-                <guid>https://railfansday.github.io/artikelsemua81/artikel/ecosystem-how-nvidia-became-a-money-making-machine-worth-trillion-559.html</guid>
-                <description>Nvidia is one of the world's most influential technology companies, supplying the microchips and computing technology underpinning the artificial intelligence (AI) boom. Its boss, Jensen Huang, has become one of the most recognisable figures in tech, and has made headlines in rec...</description>
-            </item>
-            <item>
-                <title>Earth: Nvidia signs on to Elon Musk’s space datacenter pipe dream</title>
-                <link>https://railfansday.github.io/artikelsemua81/artikel/earth-nvidia-signs-on-to-elon-musks-space-datacenter-pipe-dream-492.html</link>
-                <guid>https://railfansday.github.io/artikelsemua81/artikel/earth-nvidia-signs-on-to-elon-musks-space-datacenter-pipe-dream-492.html</guid>
-                <description>Getting GPUs into orbit may be the easy part. Putting datacenters into orbit may be extremely impractical, but that isn’t stopping Nvidia from throwing its weight behind the idea, as it finally fleshed out details surrounding a collaboration with SpaceX that the pair hinted at ov...</description>
             </item>
 </channel>
 </rss>
