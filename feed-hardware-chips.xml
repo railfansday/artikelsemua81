@@ -4,8 +4,20 @@
     <title>Portal Berita - Hardware & Chips</title>
     <link>https://railfansday.github.io/artikelsemua81/</link>
     <description>Curated news feed for Hardware & Chips.</description>
-    <lastBuildDate>Sat, 05 Dec 2026 07:21:56 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 20:30:57 -0000</lastBuildDate>
     
+            <item>
+                <title>Ecosystem: TSMC Pledges Extra $100 Billion to Support Arizona Semiconductor Campus</title>
+                <link>https://railfansday.github.io/artikelsemua81/artikel/ecosystem-tsmc-pledges-extra-100-billion-to-support-arizona-semic-2047.html</link>
+                <guid>https://railfansday.github.io/artikelsemua81/artikel/ecosystem-tsmc-pledges-extra-100-billion-to-support-arizona-semic-2047.html</guid>
+                <description>Taiwan Semiconductor Manufacturing Firm (TSMC) (TPE: 2330), the world’s producer of advanced semiconductors, has revealed looks for a further major commitment to its large-scale production site in Phoenix, Arizona. During a session for the fifth fabrication plant on the campus, m...</description>
+            </item>
+            <item>
+                <title>Earth: Industry News: For random numbers on the GPU, encrypt a counter</title>
+                <link>https://railfansday.github.io/artikelsemua81/artikel/earth-industry-news-for-random-numbers-on-the-gpu-encrypt-a-count-1968.html</link>
+                <guid>https://railfansday.github.io/artikelsemua81/artikel/earth-industry-news-for-random-numbers-on-the-gpu-encrypt-a-count-1968.html</guid>
+                <description>Iâm writing this to tell you about an elegant and simple idea that might make your code go faster. Depending on how you use GPUs, your code might already be using this idea: it has gone mainstream in ML frameworks since I first heard about it and wrote a library ten years ago i...</description>
+            </item>
             <item>
                 <title>Wildlife: Breaking: As Nvidia counsel faces U.S. Congress, Wall Street remains mixed</title>
                 <link>https://railfansday.github.io/artikelsemua81/artikel/wildlife-breaking-as-nvidia-counsel-faces-us-congress-wall-street-1932.html</link>
@@ -83,18 +95,6 @@
                 <link>https://railfansday.github.io/artikelsemua81/artikel/earth-tech-report-nvidia-made-a-secret-agreement-with-the-chinese-1091.html</link>
                 <guid>https://railfansday.github.io/artikelsemua81/artikel/earth-tech-report-nvidia-made-a-secret-agreement-with-the-chinese-1091.html</guid>
                 <description>Recent findings suggest that congressional interviews with Nvidia chief executive Jensen Huang and general counsel Tim Teter this week raised many questions about the company's export control compliance, specifically, as well as its general attitude towards U.S. national security...</description>
-            </item>
-            <item>
-                <title>Ecosystem: We’re Not Surprised That This Laptop Brand Wins CNET Readers Over</title>
-                <link>https://railfansday.github.io/artikelsemua81/artikel/ecosystem-were-not-surprised-that-this-laptop-brand-wins-cnet-rea-848.html</link>
-                <guid>https://railfansday.github.io/artikelsemua81/artikel/ecosystem-were-not-surprised-that-this-laptop-brand-wins-cnet-rea-848.html</guid>
-                <description>Narrowing down the best laptop to give over the holidays can be tough. Maybe you’re looking for one for a gamer, casual browser or college student whose needs may change sooner rather than later. On top of that, there are so many specifications to consider, like storage and size....</description>
-            </item>
-            <item>
-                <title>Earth: The Download: Nvidia’s chip smuggling admission and the noise hurting animals</title>
-                <link>https://railfansday.github.io/artikelsemua81/artikel/earth-the-download-nvidias-chip-smuggling-admission-and-the-noise-775.html</link>
-                <guid>https://railfansday.github.io/artikelsemua81/artikel/earth-the-download-nvidias-chip-smuggling-admission-and-the-noise-775.html</guid>
-                <description>This is today's edition of The Download, our weekday newsletter that provides a daily dose of what's going on in the world of technology. After repeatedly dismissing claims that Nvidia's chips were being diverted to China, Jensen Huang yesterday acknowledged for the first time th...</description>
             </item>
 </channel>
 </rss>
