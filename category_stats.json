@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-06T07:12:21.856207",
-  "total_articles": 2126,
+  "generated_at": "2026-12-06T20:29:15.855823",
+  "total_articles": 2284,
   "by_category": {
-    "General": 1660,
-    "Business & Policy": 125,
-    "AI & Tech": 212,
-    "Gadgets": 39,
-    "Hardware & Chips": 27,
+    "General": 1797,
+    "Business & Policy": 133,
+    "AI & Tech": 220,
+    "Hardware & Chips": 29,
+    "Gadgets": 42,
     "EV & Auto": 63
   },
   "top_sources": {
-    "Earth": 88,
-    "Sciencedaily": 71,
-    "Co": 69,
-    "Siliconangle": 59,
-    "Space": 34,
-    "Com": 33,
+    "Earth": 103,
+    "Co": 87,
+    "Sciencedaily": 75,
+    "Siliconangle": 60,
+    "Com": 37,
+    "Space": 36,
+    "Collider": 30,
+    "Prnewswire": 28,
     "Insurancebusinessmag": 27,
-    "Collider": 25,
     "Cntraveler": 25,
-    "Prnewswire": 24,
     "Universetoday": 24,
     "Pv-magazine": 24,
     "CNBC": 24,
     "Powermag": 24,
-    "Insurancejournal": 21
+    "Cryptopotato": 21
   }
 }
