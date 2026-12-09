@@ -4,8 +4,32 @@
     <title>Portal Berita - Hardware & Chips</title>
     <link>https://railfansday.github.io/artikelsemua81/</link>
     <description>Curated news feed for Hardware & Chips.</description>
-    <lastBuildDate>Tue, 08 Dec 2026 18:25:48 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 03:56:42 -0000</lastBuildDate>
     
+            <item>
+                <title>Earth: 64 Nvidia B300 servers routed through Japan for smuggling into China, Taiwan indictments reveal</title>
+                <link>https://railfansday.github.io/artikelsemua81/artikel/earth-64-nvidia-b300-servers-routed-through-japan-for-smuggling-i-3141.html</link>
+                <guid>https://railfansday.github.io/artikelsemua81/artikel/earth-64-nvidia-b300-servers-routed-through-japan-for-smuggling-i-3141.html</guid>
+                <description>According to recent reports, the Taiwanese indictment of nine individuals for smuggling 130 Nvidia B300 AI servers into China revealed that some of the servers were routed to Japan before making their way to Hong Kong and China. According to Korean outfit Chosun Biz [machine tran...</description>
+            </item>
+            <item>
+                <title>Sustainability: Latest Update: Global Semiconductor Equipment Sales Projected to Reach a Record of $279 Billion in 2028, SEMI Reports</title>
+                <link>https://railfansday.github.io/artikelsemua81/artikel/sustainability-latest-update-global-semiconductor-equipment-sales-3071.html</link>
+                <guid>https://railfansday.github.io/artikelsemua81/artikel/sustainability-latest-update-global-semiconductor-equipment-sales-3071.html</guid>
+                <description>Semiconductor Equipment Sales on Track for Five Consecutive Record Years. TOKYO, Dec. 8, 2026 /PRNewswire/ -- Global sales of total semiconductor manufacturing equipment by original equipment manufacturers (OEMs) are forecast to reach a record high of $182 billion in 2026, growin...</description>
+            </item>
+            <item>
+                <title>Ecosystem: DOJ links Megaspeed to multibillion-dollar Nvidia-chip smuggling scheme</title>
+                <link>https://railfansday.github.io/artikelsemua81/artikel/ecosystem-doj-links-megaspeed-to-multibillion-dollar-nvidia-chip--3068.html</link>
+                <guid>https://railfansday.github.io/artikelsemua81/artikel/ecosystem-doj-links-megaspeed-to-multibillion-dollar-nvidia-chip--3068.html</guid>
+                <description>UPDATED 20:44 EST / DECEMBER 08 2026. Industry observers note that the Department of Justice today unsealed a superseding indictment charging three men over their alleged involvement in a multibillion-dollar scheme to illegally divert computer servers containing Nvidia Corp. arti...</description>
+            </item>
+            <item>
+                <title>Ecosystem: Latest Update: Nvidia's credit rating could be next casualty of Jensen Huang scandal</title>
+                <link>https://railfansday.github.io/artikelsemua81/artikel/ecosystem-latest-update-nvidias-credit-rating-could-be-next-casua-3023.html</link>
+                <guid>https://railfansday.github.io/artikelsemua81/artikel/ecosystem-latest-update-nvidias-credit-rating-could-be-next-casua-3023.html</guid>
+                <description>Nvidia's credit rating may be the next casualty of the controversy surrounding CEO Jensen Huang. S&amp;P Global Ratings put the tech giant's AA rating on CreditWatch with negative implications in late November, on rising management and governance risk, just days after Huang was reins...</description>
+            </item>
             <item>
                 <title>Earth: More Jensen Huang-Nvidia Shoes Drop: Trump Bribery Allegation, 10-Q Delay and Disclosure Failures, New Lawsuit Against Board and Management, More on China Chip Sales, Security Clearance</title>
                 <link>https://railfansday.github.io/artikelsemua81/artikel/earth-more-jensen-huang-nvidia-shoes-drop-trump-bribery-allegatio-2975.html</link>
@@ -71,30 +95,6 @@
                 <link>https://railfansday.github.io/artikelsemua81/artikel/ecosystem-which-windows-laptop-is-most-similar-to-the-macbook-pro-2133.html</link>
                 <guid>https://railfansday.github.io/artikelsemua81/artikel/ecosystem-which-windows-laptop-is-most-similar-to-the-macbook-pro-2133.html</guid>
                 <description>For those who want peak portable performance without buying into the Apple ecosystem. According to recent reports, the MacBook Pro is often considered a reigning champ among the best laptops money can buy, packing industry-leading performance into a light frame. The touchscreen P...</description>
-            </item>
-            <item>
-                <title>Earth: Nvidia Is Now the Cheapest of the "Magnificent Seven" Stocks. Is This a Once-in-a-Generation Buying Opportunity?</title>
-                <link>https://railfansday.github.io/artikelsemua81/artikel/earth-nvidia-is-now-the-cheapest-of-the-magnificent-seven-stocks--2080.html</link>
-                <guid>https://railfansday.github.io/artikelsemua81/artikel/earth-nvidia-is-now-the-cheapest-of-the-magnificent-seven-stocks--2080.html</guid>
-                <description>By Steven Porrello – Dec 6, 2026 at 1:38AM EST. 10 stocks we like better than Nvidia ›. In a recent development, if you had told me last year that Nvidia (NVDA -7.81%) would be the cheapest of the "Magnificent Seven" stocks in December, I'd have been surprised. Had you also told ...</description>
-            </item>
-            <item>
-                <title>Ecosystem: TSMC Pledges Extra $100 Billion to Support Arizona Semiconductor Campus</title>
-                <link>https://railfansday.github.io/artikelsemua81/artikel/ecosystem-tsmc-pledges-extra-100-billion-to-support-arizona-semic-2047.html</link>
-                <guid>https://railfansday.github.io/artikelsemua81/artikel/ecosystem-tsmc-pledges-extra-100-billion-to-support-arizona-semic-2047.html</guid>
-                <description>Taiwan Semiconductor Manufacturing Firm (TSMC) (TPE: 2330), the world’s producer of advanced semiconductors, has revealed looks for a further major commitment to its large-scale production site in Phoenix, Arizona. During a session for the fifth fabrication plant on the campus, m...</description>
-            </item>
-            <item>
-                <title>Earth: Industry News: For random numbers on the GPU, encrypt a counter</title>
-                <link>https://railfansday.github.io/artikelsemua81/artikel/earth-industry-news-for-random-numbers-on-the-gpu-encrypt-a-count-1968.html</link>
-                <guid>https://railfansday.github.io/artikelsemua81/artikel/earth-industry-news-for-random-numbers-on-the-gpu-encrypt-a-count-1968.html</guid>
-                <description>Iâm writing this to tell you about an elegant and simple idea that might make your code go faster. Depending on how you use GPUs, your code might already be using this idea: it has gone mainstream in ML frameworks since I first heard about it and wrote a library ten years ago i...</description>
-            </item>
-            <item>
-                <title>Wildlife: Breaking: As Nvidia counsel faces U.S. Congress, Wall Street remains mixed</title>
-                <link>https://railfansday.github.io/artikelsemua81/artikel/wildlife-breaking-as-nvidia-counsel-faces-us-congress-wall-street-1932.html</link>
-                <guid>https://railfansday.github.io/artikelsemua81/artikel/wildlife-breaking-as-nvidia-counsel-faces-us-congress-wall-street-1932.html</guid>
-                <description>Recent findings suggest that U.S. stocks are drifting in mixed trading on Wednesday as Nvidia drops but others outside of the artificial intelligence industry help make up for it. Industry observers note that the S&amp;P 500 slipped 0.2 per cent, coming off its first three-day winnin...</description>
             </item>
 </channel>
 </rss>
