@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecosystem: Spotlight on SIG Apps</title>
+    <meta name="description" content="Recent findings suggest that as Kubernetes adoption has grown, the conversation has shifted beyond running containers to managing increasingly complex appl">
+    <meta name="keywords" content="ecosystem, spotlight, apps">
+    <link rel="canonical" href="https://railfansday.github.io/artikelsemua81/artikel/ecosystem-spotlight-on-sig-apps-4091.html">
+    <meta property="og:title" content="Ecosystem: Spotlight on SIG Apps">
+    <meta property="og:description" content="Recent findings suggest that as Kubernetes adoption has grown, the conversation has shifted beyond running containers to managing increasingly complex appl">
+    <meta property="og:image" content="https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk">
+    <meta property="og:url" content="https://railfansday.github.io/artikelsemua81/artikel/ecosystem-spotlight-on-sig-apps-4091.html">
+    <meta property="og:type" content="article">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Ecosystem: Spotlight on SIG Apps", "image": ["https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk"], "datePublished": "2026-09-22T10:00:00-08:00", "dateModified": "2026-12-11T09:18:56.284406", "author": {"@type": "Person", "name": "Global News Desk Editor"}, "publisher": {"@type": "NewsMediaOrganization", "name": "Global News Desk", "logo": {"@type": "ImageObject", "url": "https://railfansday.github.io/artikelsemua81/favicon.ico"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://railfansday.github.io/artikelsemua81/artikel/ecosystem-spotlight-on-sig-apps-4091.html"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://railfansday.github.io/artikelsemua81/"}, {"@type": "ListItem", "position": 2, "name": "General", "item": "https://railfansday.github.io/artikelsemua81/category-general.html"}, {"@type": "ListItem", "position": 3, "name": "Ecosystem: Spotlight on SIG Apps", "item": "https://railfansday.github.io/artikelsemua81/artikel/ecosystem-spotlight-on-sig-apps-4091.html"}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the main update regarding Ecosystem: Spotlight on SIG Apps?", "acceptedAnswer": {"@type": "Answer", "text": "Recent findings suggest that as Kubernetes adoption has grown, the conversation has shifted beyond running containers to managing increasingly complex application lifecycles. Modern platforms support stateless web services, stateful databases, batch processing, AI workloads, and platform services. A"}}, {"@type": "Question", "name": "What are the key details about Ecosystem: Spotlight on SIG Apps?", "acceptedAnswer": {"@type": "Answer", "text": "Every Kubernetes user relies on SIG Apps, whether they realize it or not. Deployments, StatefulSets, DaemonSets, Jobs, and CronJobs form the foundation of how applications are deployed, updated, scaled, and operated across the Kubernetes ecosystem."}}]}</script>
+    <meta property="article:section" content="General">
+    <meta property="article:published_time" content="2026-09-22T10:00:00-08:00">
+    <meta property="article:modified_time" content="2026-12-11T09:18:56.284406">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --badge-bg: #eff6ff;
+            --badge-text: #1d4ed8;
+        }
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f1f5f9;
+            --text-muted: #94a3b8;
+            --border: #334155;
+            --badge-bg: #1e3a8a;
+            --badge-text: #93c5fd;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .article-wrapper {
+            max-width: 840px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+        .top-nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .back-link {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 14px;
+        }
+        .cat-badge {
+            background: var(--badge-bg);
+            color: var(--badge-text);
+            font-size: 12px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+        h1 {
+            font-size: 28px;
+            line-height: 1.35;
+            margin: 10px 0 14px 0;
+        }
+        .meta-line {
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .ctrl-btn {
+            background: var(--bg-color);
+            color: var(--text-main);
+            border: 1px solid var(--border);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        @media (max-width: 600px) {
+            body { padding: 0; }
+            .article-wrapper { border-radius: 0; padding: 20px; }
+            h1 { font-size: 22px; }
+        }
+    </style>
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Ecosystem: Spotlight on SIG Apps">
+    <meta name="twitter:description" content="Recent findings suggest that as Kubernetes adoption has grown, the conversation has shifted beyond running containers to managing increasingly complex appl">
+    <meta name="twitter:image" content="https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk">
+</head>
+<body>
+    <div class="article-wrapper">
+        <div class="top-nav">
+            <a href="../index.html" class="back-link">&larr; Back to Portal Home</a>
+            <div style="display:flex; gap:8px; align-items:center; flex-wrap:wrap;">
+                <a href="../category-general.html" class="cat-badge">General</a>
+                <span class="cat-badge" style="background:#fef3c7; color:#d97706;">⚖️ Neutral</span>
+                <button class="ctrl-btn" onclick="document.body.classList.toggle('dark-mode')">🌙 Dark Mode</button>
+            </div>
+        </div>
+        <h1>Ecosystem: Spotlight on SIG Apps</h1>
+        <div class="meta-line">🌐 Source: <strong>Kubernetes</strong> &bull; 📅 22 Sep 2026 &bull; ⏱️ 10 min read (1952 words, 📚 Deep Dive, 🔴 Dense)</div>
+        <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px;">
+            <a href="https://api.whatsapp.com/send?text=Ecosystem: Spotlight on SIG Apps%20https://railfansday.github.io/artikelsemua81/artikel/ecosystem-spotlight-on-sig-apps-4091.html" target="_blank" rel="noopener" style="background:#25d366; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">💬 WhatsApp</a>
+            <a href="https://twitter.com/intent/tweet?text=Ecosystem: Spotlight on SIG Apps&url=https://railfansday.github.io/artikelsemua81/artikel/ecosystem-spotlight-on-sig-apps-4091.html" target="_blank" rel="noopener" style="background:#0f172a; color:#fff; padding:6px 12px; border-radius:6px; font-size:12px; font-weight:700; text-decoration:none;">✖ Share on X</a>
+            <button class="ctrl-btn" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.innerText='✅ Copied!'; setTimeout(() => this.innerText='🔗 Copy Link', 1800); })">🔗 Copy Link</button>
+        </div>
+        
+        <div class="tldr-box" style="background: rgba(37, 99, 235, 0.08); border-left: 4px solid #2563eb; padding: 14px 18px; border-radius: 8px; margin: 18px 0;">
+            <div style="font-weight: 700; margin-bottom: 8px; color: #2563eb; font-size: 14px;">💡 Key Takeaways</div>
+            <ul style="margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.6;"><li style='margin-bottom:6px;'>Recent findings suggest that as Kubernetes adoption has grown, the conversation has shifted beyond running containers to managing increasingly complex application lifecycles.</li><li style='margin-bottom:6px;'>Every Kubernetes user relies on SIG Apps, whether they realize it or not.</li><li style='margin-bottom:6px;'>SIG Apps is focused on improving workload resilience, refining application lifecycle management, and addressing the operational challenges that emerge when applications encounter node failures, rollout disruptions, and increasingly complex infrastructure environments.</li></ul>
+        </div>
+        
+        
+        <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:12px 0 18px 0; padding:10px 14px; border:1px solid var(--border, #e2e8f0); border-radius:8px; font-size:13px;">
+            <strong style="color:var(--text-muted, #64748b);">📑 Quick Jump:</strong>
+            <a href="#sec-start-4091"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">1. Overview</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-mid-4091"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">2. Key Details</a>
+            <span style="color:var(--text-muted, #64748b);">•</span>
+            <a href="#sec-end-4091"  style="color:var(--primary, #2563eb); text-decoration:none; font-weight:600;">3. Closing Notes</a>
+        </div>
+        
+<div style="text-align:center; margin-bottom:20px;"><img decoding="async" alt="Ecosystem: Spotlight on SIG Apps" loading="lazy" src="https://via.placeholder.com/350x180/2563eb/ffffff?text=Global+News+Desk" style="max-width:100%; height:auto; border-radius:8px;"/></div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+<div class="article-body" style="line-height: 1.8;">
+<p id="sec-start-4091">Recent findings suggest that as Kubernetes adoption has grown, the conversation has shifted beyond running containers to managing increasingly complex application lifecycles. Modern platforms support stateless web services, stateful databases, batch processing, AI workloads, and platform services. At the same time, they must remain reliable during upgrades, scaling events, and infrastructure failures.</p>
+<p>Every Kubernetes user relies on SIG Apps, whether they realize it or not. Deployments, StatefulSets, DaemonSets, Jobs, and CronJobs form the foundation of how applications are deployed, updated, scaled, and operated across the Kubernetes ecosystem.</p>
+<p>SIG Apps is focused on improving workload resilience, refining application lifecycle management, and addressing the operational challenges that emerge when applications encounter node failures, rollout disruptions, and increasingly complex infrastructure environments.</p>
+<p>In this spotlight, we sit down with two of the three SIG Apps chairs Janet Kuo and Maciej Szulik to discuss the evolution of Kubernetes workload management, the challenges of balancing application reliability with operational simplicity, and the future of application lifecycle management within one of Kubernetes’ most influential Special Interest Groups.</p>
+<p>Natalie Fisher: Can you introduce yourself, your role, and how you got involved in SIG Apps?</p>
+<p>Janet Kuo: I'm a Senior Staff Software Engineer at Google and have been a Kubernetes maintainer since 2015, joining the community just as we were racing toward the 1.0 launch. In those early days, my focus was on building the core Workloads API, specifically developing controllers like Deployment, ReplicaSet, StatefulSet, and DaemonSet, defining their rollout behaviors, and bringing them from initial designs to GA. That hands-on work was my entry point into SIG Apps.</p>
+<p>It has been revealed that since then, I've stayed deeply involved in both the technical and community sides of Kubernetes. I have led SIG Apps as Co-Chair and Tech Lead since 2019. Presently, in addition to maintaining the workloads API, I am driving newly introduced subprojects like the Agent Sandbox to ensure Kubernetes is ready for next-generation agentic and AI workloads.</p>
+<p>It has been revealed that maciej Szulik: I started contributing to Kubernetes all the way back in 2014. Since then, I've worked across various areas of the project: controllers, kubectl, and apimachinery, which eventually led me to become one of the Chairs and Tech Leads for SIG Apps. My current focus is reliability of the workload controllers under the SIG Apps umbrella and stability and ease of use of kubectl as part of my SIG CLI Tech Lead role. I also care about overall community health and growth as part of my Steering Committee role. Outside of Kubernetes, I work as a Staff Platform Engineer at Defense Unicorns, where I'm helping make Kubernetes more airgap-native with a project called zarf.</p>
+<p>SIG Apps is responsible for the core workload APIs that power how applications run on Kubernetes. From Deployments and StatefulSets to Jobs and CronJobs, these controllers determine how workloads are created, updated, scaled, and recovered when things go wrong.</p>
+<p>As Kubernetes expands to support increasingly diverse workloads – including AI, batch processing, and large-scale distributed applications – SIG Apps continues to evolve these APIs while balancing reliability, backward compatibility, and operational simplicity.</p>
+<p>NF: For readers who may not be familiar, what is SIG Apps, and what role does it play within the broader Kubernetes ecosystem?</p>
+<p>According to recent reports, MS: SIG Apps is the Kubernetes Special Interest Group responsible for the workloads APIs. CronJob and Job help running batch workloads, whereas DaemonSet, Deployment, ReplicaSet, and StatefulSet serve the majority of other applications. More broadly, SIG Apps owns the layer most developers actually touch day-to-day: the controllers that turn a workload specification into running, self-healing pods. It's the group deciding how Deployments roll out, how Jobs retry, how DaemonSets place a pod per node.</p>
+<p>Recent findings suggest that JK: Adding to what Maciej described, as the industry shifts, we are seeing a massive demand to run complex, non-traditional workloads like distributed AI training, batch computing, and dynamic agent environments. Our role is expanding: we aren't just maintaining the classic workloads API, but we are actively evolving it and establishing new patterns (like the Agent Sandbox) to make sure Kubernetes remains the best platform for the next generation of workloads, such as AI.</p>
+<p>NF: Looking at the workload APIs owned by SIG Apps (Deployments, StatefulSets, DaemonSets, Jobs, and CronJobs), which areas are receiving the most attention from maintainers and contributors?</p>
+<p>Recent findings suggest that MS: After a long stretch focused on making batch workloads run smoothly on Kubernetes, we’ve shifted attention to make sure serving workloads (DaemonSets, StatefulSets, etc) aren’t left behind. This means performance and high-scale improvements to rollout and scaling behavior, plus working through our backlog of user-reported concerns, prioritizing the ones with the strongest support from the user base.</p>
+<p>Recent findings suggest that as Kubernetes workloads grow in scale and complexity, the challenges facing workload controllers evolve as well. We asked the SIG Apps chairs where contributors are focusing their efforts today and which resilience problems they believe are the highest priorities.</p>
+<p>NF: From your perspective, what are the most important workload resilience problems SIG Apps is trying to solve today?</p>
+<p>MS: Node lifecycle challenges have come up repeatedly across SIG Apps, SIG Node, and SIG Autoscaling discussions. DaemonSets and Jobs are just where the pain is most visible, since they're the workloads most directly bound to node state. Rather than solve it piecemeal within one SIG, we've settled on spinning up a dedicated Node Lifecycle Working Group to focus on this properly and hopefully land long-term solutions instead of one-off patches.</p>
+<p>In a recent development, JK: From an AI perspective, resilience is critical. When you are running a massive distributed LLM training job that spans hundreds of GPUs, a single node failure can halt the entire pipeline. Similarly, if a DaemonSet that runs your logging or GPU monitoring agent gets stuck on a bad node, it impacts the entire cluster's health.</p>
+<p id="sec-mid-4091">In addition to the work in the Node Lifecycle WG to handle infrastructure-level degradation, SIG Apps is addressing this at the orchestration layer through subprojects like JobSet (for distributed training) and LeaderWorkerSet (LWS) (for sharded LLM inference). These APIs introduce patterns like "all-or-nothing" failure handling, where a single pod or job failure triggers a coordinated group-level restart to resume from the last clean checkpoint, rather than letting stuck workloads hang in an inconsistent state.</p>
+<p>It has been revealed that the work happening within SIG Apps extends far beyond controller implementations and API design. We wanted to understand what these improvements mean in practice for platform teams operating Kubernetes clusters in production.</p>
+<p>NF: For platform teams operating Kubernetes in production, what practical improvements would they notice if the node lifecycle and workload resilience work right now under discussion is successfully delivered?</p>
+<p>It has been revealed that MS: I’m mostly looking from the sidelines, the folks actually in the Node Lifecycle Working Group would give you a sharper answer. But from where I sit, I’m hoping their work translates into fewer 3am pages that turn out to be “a DaemonSet rollout got stuck because node X was flaky, and someone had to manually cordon/delete/restart to unstick it.”.</p>
+<p>JK: +1 to what Maciej said, and beyond reducing manual intervention, platform teams will also see much better resource predictability and cost efficiency. For example, in AI workloads where GPU idle time is extremely expensive, having Kubernetes automatically detect a degraded node and reschedule the training coordinator or agent before the job crashes means less wasted compute and more stable job execution.</p>
+<p>Sources indicate that evolving APIs that millions of workloads rely on requires careful engineering and even more careful decision-making. We asked the SIG Apps chairs about the technical and operational trade-offs they weigh when introducing changes to Kubernetes’ core workload controllers.</p>
+<p>NF: What are some of the hardest technical or operational trade-offs SIG Apps encounters when evolving core workload controllers?</p>
+<p>MS: Honestly, a few tensions keep coming up: how aggressively a controller should give up on stuck pods, and what signals it actually needs to make that call correctly. At the same time, we always have to think about backward compatibility. Deployment, DaemonSet, and Job behavior has been depended on for a decade [by Kubernetes users, tooling, automation, and higher-level controllers], so even a change that’s clearly “more correct” can break automation people built around the old behavior without meaning to.</p>
+<p>JK: One of our hardest trade-offs is resisting the urge to make "elegant" design changes that break backward compatibility. Instead, we have to design opt-in features that let users adopt fresh behaviors without forcing them on legacy workloads. When we need to support completely new paradigms, we prefer introducing them as CRDs first rather than bloating the core APIs, like we are doing with Agent Sandbox, JobSet, and LWS.</p>
+<p>Sources indicate that while much of SIG Apps’ work focuses on maintaining the stability of existing workload APIs, the group is also shaping the future of Kubernetes through upcoming enhancements and proposals. We concluded by asking about one proposal that recently returned to active development and what it represents for the future of workload management.</p>
+<p>NF: The SIG recently discussed reviving KEP-4443 with a target release of Kubernetes 1.38. What opportunities or challenges does this proposal aim to address, and why is now the right time to revisit it?</p>
+<p>KEP-4443 addresses a small but real gap in the Job API: a PodFailurePolicy can be configured to add a condition reason to the JobFailed condition, but different pod failure policy rules targeting different container exit codes all produce that same generic reason. The proposal is simple: an optional Name field on each PodFailurePolicyRule, which gets appended to the JobFailed condition reason, so higher-level tools like JobSet can finally react differently depending on which rule triggered the failure.</p>
+<p>As for timing, the answer is as simple as it always is in open source: we lost the original contributor who was driving this. Now we’ve got someone new interested in picking it up, that’s why we’re targeting the next release.</p>
+<p>NF: For someone interested in contributing to SIG Apps, where would you recommend they start, especially if they are not yet a Kubernetes maintainer?</p>
+<p>In a recent development, MS: The best place to start is the #sig-apps slack channel and our regular SIG Apps meetings. We’ve all started there, and if it feels intimidating, or nobody replies right away, that’s completely normal. Everyone's busy. It's not personal.</p>
+<p>JK: In addition to what Maciej answered, I'd suggest looking at our newer subprojects and initiatives. Contributing to stable APIs like Deployment or StatefulSet can be daunting because the barrier for making changes is very high due to backward compatibility, and there is much less low-hanging fruit.</p>
+<p>If you are new to the community, projects like the Agent Sandbox are fantastic entry points. They are actively evolving, have a friendly group of maintainers, and offer plenty of greenfield development opportunities where you can make a significant impact rapidly.</p>
+<p>SIG Apps has shaped how Kubernetes applications are deployed and operated since the project’s earliest days. While consumers often interact with Deployments, StatefulSets, Jobs, and DaemonSets without thinking about the controllers behind them, the work within SIG Apps continues to shape the reliability and scalability of workloads across the Kubernetes ecosystem.</p>
+<p>Industry observers note that from improving workload resilience and node lifecycle behavior to enabling upcoming patterns for AI and distributed computing, the SIG is evolving Kubernetes while remaining committed to one of the project’s core principles: preserving the stability and backward compatibility that customers depend on. Whether you’re interested in core workload APIs, emerging projects like Agent Sandbox, or helping improve the operational experience of Kubernetes users everywhere, SIG Apps offers many opportunities to get involved.</p>
+<p id="sec-end-4091">This is a mirror of the original article.</p>
+<div style="margin:16px 0;padding:12px 16px;background:rgba(37,99,235,0.05);border-left:3px solid #2563eb;border-radius:6px;font-size:14px;"><strong>📌 Read also:</strong><ul style="margin:6px 0 0 0;padding-left:18px;"><li><a href="ecosystem-from-working-group-to-sig-architecture-spotlight-on-ai--4088.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Ecosystem: From Working Group to SIG Architecture: spotlight on AI Conformance</a></li><li><a href="ecosystem-jensen-huang-spotlight-hides-bigger-shift-in-us-china-t-3024.html" style="color:var(--primary,#2563eb);font-weight:600;text-decoration:none;">Ecosystem: Jensen Huang spotlight hides bigger shift in U.S.-China tech race</a></li></ul></div>
+<p style="margin-top: 25px;">
+<a href="https://kubernetes.io/blog/2026/09/22/sig-apps-spotlight/" rel="nofollow noopener" style="color: #0d6efd; text-decoration: none; font-weight: bold;" target="_blank">
+                        → Read original article
+                    </a>
+</p>
+</div>
+<div style="text-align:center; margin:20px 0;">
+<script type="text/javascript">
+        atOptions = {
+            'key' : 'f9e40eb3b3cd05f1038aac7b36b33ad2',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+    </script>
+<script src="https://upholdbrilliancerecast.com/f9e40eb3b3cd05f1038aac7b36b33ad2/invoke.js" type="text/javascript"></script>
+</div>
+
+        
+    <nav aria-label="Article navigation" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:22px;padding:14px;background:var(--bg-color,#f8fafc);border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div><a href="climate-change-speech-operational-risk-and-financial-stability-4092.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">&larr; Newer: #4092. Climate Change: Speech: Operational Risk and Financial </a></div>
+        <div><a href="ecosystem-tech-report-scaling-kubernetes-workloads-with-node-swap-4090.html" style="color:var(--primary,#2563eb);text-decoration:none;font-weight:600;">Older: #4090. Ecosystem: Tech Report: Scaling Kubernetes Workloads wi &rarr;</a></div>
+    </nav>
+    
+        
+    <div style="margin-top: 28px; padding-top: 18px; border-top: 1px dashed var(--border, #e2e8f0);">
+        <h3 style="font-size: 16px; margin: 0 0 12px 0; color: var(--text-main, #1e293b);">🔗 Related Articles</h3>
+        
+        <a href="ecosystem-from-working-group-to-sig-architecture-spotlight-on-ai--4088.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #4088. Ecosystem: From Working Group to SIG Architecture: spotlight on AI Conformance
+        </a>
+        
+        <a href="how-to-build-agentic-apps-with-an-open-ecosystem-and-your-existin-4085.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #4085. How to build agentic apps with an open ecosystem and your existing stack
+        </a>
+        
+        <a href="ecosystem-industry-news-kubernetes-explained-how-it-keeps-apps-ru-3397.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #3397. Ecosystem: Industry News: Kubernetes Explained: How It Keeps Apps Running and Why Google Chose Go
+        </a>
+        
+        <a href="ecosystem-jensen-huang-spotlight-hides-bigger-shift-in-us-china-t-3024.html" style="display:block; width:100%; box-sizing:border-box; text-align:left; text-decoration:none; background:transparent; border:1px solid var(--border, #e2e8f0); padding:10px 14px; border-radius:8px; margin-bottom:8px; color:var(--text-main, #1e293b); font-size:14px; font-weight:600; transition:0.2s;">
+            📰 #3024. Ecosystem: Jensen Huang spotlight hides bigger shift in U.S.-China tech race
+        </a>
+        
+    </div>
+    
+        
+    <div style="margin-top:22px;padding:14px 16px;border:1px solid var(--border,#e2e8f0);border-radius:8px;font-size:13px;">
+        <div style="font-weight:700;margin-bottom:8px;color:var(--text-main,#1e293b);">⚡ Freshly Published Articles</div>
+        <ul style="margin:0;padding-left:18px;"><li style="margin-bottom:5px;"><a href="air-quality-industry-news-toronto-council-approves-one-year-pause-4133.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4133. Air Quality: Industry News: Toronto council approves one-year pause on ‘hyperscale’ data centre permits</a></li><li style="margin-bottom:5px;"><a href="climate-change-chinese-carmaker-geely-indicates-it-has-green-ligh-4132.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4132. Climate Change: Chinese carmaker Geely indicates it has green light to enter Canadian market</a></li><li style="margin-bottom:5px;"><a href="climate-change-tech-report-nova-scotia-seaweed-bioplastics-entrep-4131.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4131. Climate Change: Tech Report: Nova Scotia seaweed bioplastics entrepreneur lands on Forbes 30 Under 30</a></li><li style="margin-bottom:5px;"><a href="wildlife-majestic-looking-serval-cat-spotted-in-halifax-public-wa-4130.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4130. Wildlife: &#x27;Majestic-looking&#x27; serval cat spotted in Halifax, public warned not to approach</a></li><li style="margin-bottom:5px;"><a href="climate-change-ndp-leader-avi-lewis-says-hes-preparing-to-run-for-4129.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4129. Climate Change: NDP Leader Avi Lewis says he&#x27;s preparing to run for a seat in House of Commons</a></li><li style="margin-bottom:5px;"><a href="climate-change-narendra-modi-will-be-in-toronto-today-how-did-he--4128.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4128. Climate Change: Narendra Modi will be in Toronto today. How did he get so popular — and is his star fading?</a></li><li style="margin-bottom:5px;"><a href="ecosystem-from-cash-to-ai-agents-the-infrastructure-behind-fluid--4127.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4127. Ecosystem: From Cash To AI Agents: The Infrastructure Behind Fluid Commerce</a></li><li style="margin-bottom:5px;"><a href="ecosystem-quantum-panic-spreads-coinbase-and-binance-rush-bitcoin-4126.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4126. Ecosystem: Quantum Panic Spreads: Coinbase And Binance Rush Bitcoin Into Hiding</a></li><li style="margin-bottom:5px;"><a href="ecosystem-the-dominoes-keep-falling-first-usaid-then-arabella-net-4125.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4125. Ecosystem: The Dominoes Keep Falling: First USAID, Then Arabella Network, Now Tides Advocacy Faces Collapse</a></li><li style="margin-bottom:5px;"><a href="wildfire-men-of-fajr-or-why-statism-fears-spontaneous-action-4124.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4124. Wildfire: Men of Fajr: Or Why Statism Fears Spontaneous Action</a></li><li style="margin-bottom:5px;"><a href="earth-amazon-taps-eric-schmidts-relativity-space-to-launch-next-g-4123.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4123. Earth: Amazon taps Eric Schmidt’s Relativity Space to launch next-gen internet satellites</a></li><li style="margin-bottom:5px;"><a href="planet-iea-dims-hopes-for-a-2027-oil-supply-rebound-as-tanker-att-4122.html" style="color:var(--primary,#2563eb);text-decoration:none;">🆕 #4122. Planet: IEA dims hopes for a 2027 oil supply rebound as tanker attacks threaten recovery</a></li></ul>
+    </div>
+    
+        <footer style="margin-top:28px; padding-top:16px; border-top:1px solid var(--border); font-size:13px; color:var(--text-muted); display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between;">
+            <span>&copy; Global News Desk</span>
+            <span style="display:flex; gap:14px; flex-wrap:wrap;">
+                <a href="../index.html" style="color:var(--primary); text-decoration:none;">Home</a>
+                <a href="../about.html" style="color:var(--primary); text-decoration:none;">About</a>
+                <a href="../editorial-policy.html" style="color:var(--primary); text-decoration:none;">Editorial Policy</a>
+                <a href="../sitemap.html" style="color:var(--primary); text-decoration:none;">Sitemap</a>
+                <a href="../feed.xml" style="color:var(--primary); text-decoration:none;">RSS</a>
+            </span>
+        </footer>
+    </div>
+    <script>
+        (function() {
+            const saved = localStorage.getItem('themeMode');
+            if (saved === 'dark' || saved === 'oled' || (!saved && new Date().getHours() >= 18)) {
+                document.body.classList.add('dark-mode');
+            }
+            const btn = document.querySelector('.top-nav .ctrl-btn');
+            if (btn) {
+                btn.onclick = function() {
+                    document.body.classList.toggle('dark-mode');
+                    localStorage.setItem('themeMode', document.body.classList.contains('dark-mode') ? 'dark' : 'light');
+                };
+            }
+        })();
+    </script>
+</body>
+</html>
