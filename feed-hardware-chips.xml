@@ -4,8 +4,14 @@
     <title>Portal Berita - Hardware & Chips</title>
     <link>https://railfansday.github.io/artikelsemua81/</link>
     <description>Curated news feed for Hardware & Chips.</description>
-    <lastBuildDate>Fri, 11 Dec 2026 09:25:25 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 05:55:52 -0000</lastBuildDate>
     
+            <item>
+                <title>Ecosystem: From secrecy to open source transparency: Tropic Square challenges the semiconductor security playbook</title>
+                <link>https://railfansday.github.io/artikelsemua81/artikel/ecosystem-from-secrecy-to-open-source-transparency-tropic-square--4383.html</link>
+                <guid>https://railfansday.github.io/artikelsemua81/artikel/ecosystem-from-secrecy-to-open-source-transparency-tropic-square--4383.html</guid>
+                <description>Hardware security has moved from a nice-to-have to a critical priority due to the rise of AI, quantum computing and increased regulations. Founded in 2020, Czech manufacturer Tropic Square designs auditable semiconductor security chips that protect some of the most critical asset...</description>
+            </item>
             <item>
                 <title>Ecosystem: ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories</title>
                 <link>https://railfansday.github.io/artikelsemua81/artikel/ecosystem-threatsday-nvidia-zero-click-rce-linux-backdoor-returns-4086.html</link>
@@ -89,12 +95,6 @@
                 <link>https://railfansday.github.io/artikelsemua81/artikel/ecosystem-doj-links-megaspeed-to-multibillion-dollar-nvidia-chip--3068.html</link>
                 <guid>https://railfansday.github.io/artikelsemua81/artikel/ecosystem-doj-links-megaspeed-to-multibillion-dollar-nvidia-chip--3068.html</guid>
                 <description>UPDATED 20:44 EST / DECEMBER 08 2026. Industry observers note that the Department of Justice today unsealed a superseding indictment charging three men over their alleged involvement in a multibillion-dollar scheme to illegally divert computer servers containing Nvidia Corp. arti...</description>
-            </item>
-            <item>
-                <title>Ecosystem: Latest Update: Nvidia's credit rating could be next casualty of Jensen Huang scandal</title>
-                <link>https://railfansday.github.io/artikelsemua81/artikel/ecosystem-latest-update-nvidias-credit-rating-could-be-next-casua-3023.html</link>
-                <guid>https://railfansday.github.io/artikelsemua81/artikel/ecosystem-latest-update-nvidias-credit-rating-could-be-next-casua-3023.html</guid>
-                <description>Nvidia's credit rating may be the next casualty of the controversy surrounding CEO Jensen Huang. S&amp;P Global Ratings put the tech giant's AA rating on CreditWatch with negative implications in late November, on rising management and governance risk, just days after Huang was reins...</description>
             </item>
 </channel>
 </rss>
