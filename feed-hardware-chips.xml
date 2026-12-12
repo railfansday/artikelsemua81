@@ -4,8 +4,26 @@
     <title>Portal Berita - Hardware & Chips</title>
     <link>https://railfansday.github.io/artikelsemua81/</link>
     <description>Curated news feed for Hardware & Chips.</description>
-    <lastBuildDate>Sat, 12 Dec 2026 05:55:52 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 22:10:48 -0000</lastBuildDate>
     
+            <item>
+                <title>Ecosystem: Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate</title>
+                <link>https://railfansday.github.io/artikelsemua81/artikel/ecosystem-nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-4558.html</link>
+                <guid>https://railfansday.github.io/artikelsemua81/artikel/ecosystem-nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-4558.html</guid>
+                <description>Sources indicate that senators questioning Nvidia CEO Jensen Huang pulled no punches on Thursday as they repeatedly accused the executive of compromising national security in pursuit of profits and leveraging his political connections to evade accountability. Huang appeared visib...</description>
+            </item>
+            <item>
+                <title>Earth: Tech Report: Intel's first gaming-optimized chip with massive L3 cache breaks cover in early Geekbench results., challenges AMD's X3D</title>
+                <link>https://railfansday.github.io/artikelsemua81/artikel/earth-tech-report-intels-first-gaming-optimized-chip-with-massive-4548.html</link>
+                <guid>https://railfansday.github.io/artikelsemua81/artikel/earth-tech-report-intels-first-gaming-optimized-chip-with-massive-4548.html</guid>
+                <description>Recent findings suggest that intel's unreleased Core Ultra 9 4970K BFC, one of the manufacturer's answers to AMD's dominant Ryzen X3D CPUs, has surfaced in Geekbench 7 results. This Nova Lake chip is one of Intel's first to implement its rumored Big Last Level Cache (bLLC) techno...</description>
+            </item>
+            <item>
+                <title>Ecosystem: Here’s why Apple TV gaming isn’t more prominent, despite the powerful hardware</title>
+                <link>https://railfansday.github.io/artikelsemua81/artikel/ecosystem-heres-why-apple-tv-gaming-isnt-more-prominent-despite-t-4466.html</link>
+                <guid>https://railfansday.github.io/artikelsemua81/artikel/ecosystem-heres-why-apple-tv-gaming-isnt-more-prominent-despite-t-4466.html</guid>
+                <description>For the past few years, Apple has made a renewed push for gaming across the ecosystem. Whether it be Cyberpunk 2077 on the Mac, Assassin’s Creed Mirage on the iPhone, or the plethora of Mac games that have been made possible because of the game porting toolkit – the story ends af...</description>
+            </item>
             <item>
                 <title>Ecosystem: From secrecy to open source transparency: Tropic Square challenges the semiconductor security playbook</title>
                 <link>https://railfansday.github.io/artikelsemua81/artikel/ecosystem-from-secrecy-to-open-source-transparency-tropic-square--4383.html</link>
@@ -77,24 +95,6 @@
                 <link>https://railfansday.github.io/artikelsemua81/artikel/earth-industry-news-a-tiny-chip-creates-new-colors-of-light-and-c-3271.html</link>
                 <guid>https://railfansday.github.io/artikelsemua81/artikel/earth-industry-news-a-tiny-chip-creates-new-colors-of-light-and-c-3271.html</guid>
                 <description>Sources indicate that over the past several decades, scientists have made remarkable advances in using light for a wide range of scientific and industrial applications. From developing extraordinarily precise clocks to handling the petabytes of information flowing through data ce...</description>
-            </item>
-            <item>
-                <title>Earth: 64 Nvidia B300 servers routed through Japan for smuggling into China, Taiwan indictments reveal</title>
-                <link>https://railfansday.github.io/artikelsemua81/artikel/earth-64-nvidia-b300-servers-routed-through-japan-for-smuggling-i-3141.html</link>
-                <guid>https://railfansday.github.io/artikelsemua81/artikel/earth-64-nvidia-b300-servers-routed-through-japan-for-smuggling-i-3141.html</guid>
-                <description>According to recent reports, the Taiwanese indictment of nine individuals for smuggling 130 Nvidia B300 AI servers into China revealed that some of the servers were routed to Japan before making their way to Hong Kong and China. According to Korean outfit Chosun Biz [machine tran...</description>
-            </item>
-            <item>
-                <title>Sustainability: Latest Update: Global Semiconductor Equipment Sales Projected to Reach a Record of $279 Billion in 2028, SEMI Reports</title>
-                <link>https://railfansday.github.io/artikelsemua81/artikel/sustainability-latest-update-global-semiconductor-equipment-sales-3071.html</link>
-                <guid>https://railfansday.github.io/artikelsemua81/artikel/sustainability-latest-update-global-semiconductor-equipment-sales-3071.html</guid>
-                <description>Semiconductor Equipment Sales on Track for Five Consecutive Record Years. TOKYO, Dec. 8, 2026 /PRNewswire/ -- Global sales of total semiconductor manufacturing equipment by original equipment manufacturers (OEMs) are forecast to reach a record high of $182 billion in 2026, growin...</description>
-            </item>
-            <item>
-                <title>Ecosystem: DOJ links Megaspeed to multibillion-dollar Nvidia-chip smuggling scheme</title>
-                <link>https://railfansday.github.io/artikelsemua81/artikel/ecosystem-doj-links-megaspeed-to-multibillion-dollar-nvidia-chip--3068.html</link>
-                <guid>https://railfansday.github.io/artikelsemua81/artikel/ecosystem-doj-links-megaspeed-to-multibillion-dollar-nvidia-chip--3068.html</guid>
-                <description>UPDATED 20:44 EST / DECEMBER 08 2026. Industry observers note that the Department of Justice today unsealed a superseding indictment charging three men over their alleged involvement in a multibillion-dollar scheme to illegally divert computer servers containing Nvidia Corp. arti...</description>
             </item>
 </channel>
 </rss>
