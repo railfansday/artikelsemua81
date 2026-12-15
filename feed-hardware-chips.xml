@@ -4,8 +4,14 @@
     <title>Portal Berita - Hardware & Chips</title>
     <link>https://railfansday.github.io/artikelsemua81/</link>
     <description>Curated news feed for Hardware & Chips.</description>
-    <lastBuildDate>Mon, 14 Dec 2026 07:54:48 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 10:15:37 -0000</lastBuildDate>
     
+            <item>
+                <title>Planet: Will the Nvidia scandal help rival chip makers?</title>
+                <link>https://railfansday.github.io/artikelsemua81/artikel/planet-will-the-nvidia-scandal-help-rival-chip-makers-5178.html</link>
+                <guid>https://railfansday.github.io/artikelsemua81/artikel/planet-will-the-nvidia-scandal-help-rival-chip-makers-5178.html</guid>
+                <description>Nivdia boss Jensen Huang has been questioned by lawmakers on Capitol Hill. Beneath the scandal whirling around the leadership of Nvidia lies a organization that has a dominant position in the market for chips used to train and operate AI. Nvidia co-founded and led by Jensen Huang...</description>
+            </item>
             <item>
                 <title>Earth: GAMING: “Git Gud” – the biggest bosses, according to gamers</title>
                 <link>https://railfansday.github.io/artikelsemua81/artikel/earth-gaming-git-gud-the-biggest-bosses-according-to-gamers-4884.html</link>
@@ -89,12 +95,6 @@
                 <link>https://railfansday.github.io/artikelsemua81/artikel/earth-rapidus-teams-up-with-nvidia-to-challenge-tsmc-japan-backed-3674.html</link>
                 <guid>https://railfansday.github.io/artikelsemua81/artikel/earth-rapidus-teams-up-with-nvidia-to-challenge-tsmc-japan-backed-3674.html</guid>
                 <description>Japanese chip foundry startup Rapidus, which is backed by billions of dollars from Tokyo and other private investors, said that it plans to deploy a digital twin of its factories with the help of Nvidia. According to Nikkei Asia, the firm hopes that this initiative, called Rapidu...</description>
-            </item>
-            <item>
-                <title>Sustainability: Nvidia’s delayed 10-Q: probes, potential fines, Jensen Huang’s pay cut</title>
-                <link>https://railfansday.github.io/artikelsemua81/artikel/sustainability-nvidias-delayed-10-q-probes-potential-fines-jensen-3597.html</link>
-                <guid>https://railfansday.github.io/artikelsemua81/artikel/sustainability-nvidias-delayed-10-q-probes-potential-fines-jensen-3597.html</guid>
-                <description>UPDATED 19:58 EST / DECEMBER 09 2026. Nvidia Corp. today filed its delayed quarterly report, painting a picture of a manufacturer grappling with the legal, financial and reputational fallout from a scandal that has engulfed Chief Executive Jensen Huang. In a recent development, a...</description>
             </item>
 </channel>
 </rss>
