@@ -4,8 +4,14 @@
     <title>Portal Berita - Hardware & Chips</title>
     <link>https://railfansday.github.io/artikelsemua81/</link>
     <description>Curated news feed for Hardware & Chips.</description>
-    <lastBuildDate>Fri, 18 Dec 2026 13:48:14 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 22:20:45 -0000</lastBuildDate>
     
+            <item>
+                <title>Ecosystem: Nvidia's credit rating could be next casualty of Jensen Huang scandal</title>
+                <link>https://railfansday.github.io/artikelsemua81/artikel/ecosystem-nvidias-credit-rating-could-be-next-casualty-of-jensen--6788.html</link>
+                <guid>https://railfansday.github.io/artikelsemua81/artikel/ecosystem-nvidias-credit-rating-could-be-next-casualty-of-jensen--6788.html</guid>
+                <description>Nvidia's credit rating may be the next casualty of the controversy surrounding CEO Jensen Huang. S&amp;P Global Ratings put the company's AA rating on CreditWatch with negative implications in late November, on rising management and governance risk, just days after Huang was reinstat...</description>
+            </item>
             <item>
                 <title>Solar Power: SpaceX Is Buying Only Nvidia Chips for Its Data Centers. Here's What That Means for Nvidia Stock.</title>
                 <link>https://railfansday.github.io/artikelsemua81/artikel/solar-power-spacex-is-buying-only-nvidia-chips-for-its-data-cente-6620.html</link>
@@ -89,12 +95,6 @@
                 <link>https://railfansday.github.io/artikelsemua81/artikel/planet-latest-update-beloved-gaming-handheld-officially-gets-rare-5624.html</link>
                 <guid>https://railfansday.github.io/artikelsemua81/artikel/planet-latest-update-beloved-gaming-handheld-officially-gets-rare-5624.html</guid>
                 <description>Industry observers note that the gaming hardware business has been in a bad spot these last few years. As a global chip shortage driven by the buildout of AI data centers has raised prices, most major game consoles now cost more than they did at launch. In a bit of rare good news...</description>
-            </item>
-            <item>
-                <title>Planet: Will the Nvidia scandal help rival chip makers?</title>
-                <link>https://railfansday.github.io/artikelsemua81/artikel/planet-will-the-nvidia-scandal-help-rival-chip-makers-5178.html</link>
-                <guid>https://railfansday.github.io/artikelsemua81/artikel/planet-will-the-nvidia-scandal-help-rival-chip-makers-5178.html</guid>
-                <description>Nivdia boss Jensen Huang has been questioned by lawmakers on Capitol Hill. Beneath the scandal whirling around the leadership of Nvidia lies a organization that has a dominant position in the market for chips used to train and operate AI. Nvidia co-founded and led by Jensen Huang...</description>
             </item>
 </channel>
 </rss>
